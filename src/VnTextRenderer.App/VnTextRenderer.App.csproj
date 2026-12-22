@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\VnTextRenderer.Core\VnTextRenderer.Core.csproj" />
+    <ProjectReference Include="..\VnTextRenderer.Adapters\VnTextRenderer.Adapters.csproj" ReferenceOutputAssembly="false" Private="false" />
+  </ItemGroup>
+</Project>

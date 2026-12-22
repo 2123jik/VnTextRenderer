@@ -1,0 +1,14 @@
+<Project>
+  <PropertyGroup>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+
+  <!-- 无论是单个 Adapter 还是聚合的 Adapters 项目，统一输出到 App 的 adapters 运行目录 -->
+  <PropertyGroup Condition="$(MSBuildProjectName.Contains('Adapter')) and '$(MSBuildProjectName)' != 'VnTextRenderer.App'">
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>$(MSBuildThisFileDirectory)src\VnTextRenderer.App\bin\$(Configuration)\net8.0-windows\adapters\</OutputPath>
+  </PropertyGroup>
+</Project>

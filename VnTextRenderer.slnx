@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/VnTextRenderer.Core/VnTextRenderer.Core.csproj" />
+    <Project Path="src/VnTextRenderer.App/VnTextRenderer.App.csproj" />
+    <Project Path="src/VnTextRenderer.Adapters/VnTextRenderer.Adapters.csproj" />
+  </Folder>
+</Solution>
